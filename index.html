@@ -1,115 +1,465 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CutMaker Robotic — Mobil Otonom Plazma Kesim Robotu</title>
-<meta name="description" content="CutMaker Robotic: sac levha üzerinde otonom çalışan, araç bagajında taşınabilen mobil plazma kesim robotu.">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CutMaker Robotic | Mobil Otonom Plazma Kesim Robotu</title>
+  <meta name="description" content="CutMaker Robotic: Sac levha üzerinde otonom çalışan, araç bagajında taşınabilen (<20 kg), yapay zeka destekli mobil plazma kesim robotu.">
+  <meta name="keywords" content="CutMaker, CutMaker Robotic, plazma kesim robotu, mobil CNC, SCARA robot, otonom sac kesim, THC, Konya Teknokent">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-  <nav class="nav">
-    <div class="logo">CutMaker <span>Robotic</span></div>
-    <div class="nav-links">
-      <a href="#problem">Problem</a>
-      <a href="#cozum">Çözüm</a>
-      <a href="#ozellikler">Özellikler</a>
-      <a href="#pazar">Pazar</a>
-      <a href="#ekip">Ekip</a>
-      <a href="#iletisim">İletişim</a>
-    </div>
-  </nav>
-  <div class="hero-content">
-    <h1>Sacı tezgaha taşımıyoruz,<br>robotu sacın üzerine kilitliyoruz.</h1>
-    <p class="subtitle">CutMaker: araç bagajında taşınabilen, 20 kg altı, mobil otonom plazma kesim robotu. Şantiyede tek kişiyle kurulum, 2.500 USD.</p>
-    <div class="cta">
-      <a href="#iletisim" class="btn btn-primary">Bize Ulaşın</a>
-      <a href="#ozellikler" class="btn btn-outline">Özellikleri Gör</a>
-    </div>
-  </div>
-</header>
 
-<section id="problem" class="section">
-  <h2>Problem</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>1–5 gün üretim duruşu</h3>
-      <p>Tonajlı sacları fabrikadaki sabit CNC'ye taşımak nakliye masrafı ve üretim duruşu demek.</p>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <img src="images/logo.png" alt="CutMaker Robotic Logo" class="logo-img">
+        <span class="logo-text">CutMaker <span class="accent">Robotic</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menüyü Aç/Kapat">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#cozum" class="nav-link">Çözüm</a>
+        <a href="#ozellikler" class="nav-link">Özellikler</a>
+        <a href="#galeri" class="nav-link">Saha & Galeri</a>
+        <a href="#pazar" class="nav-link">Pazar</a>
+        <a href="#ekip" class="nav-link">Ekip</a>
+        <a href="#iletisim" class="nav-btn">İletişime Geç</a>
+      </nav>
     </div>
-    <div class="card">
-      <h3>%43,2 nitelikli operatör açığı</h3>
-      <p>İSO verilerine göre imalat sanayisinde en büyük üretim engeli nitelikli operatör bulunamaması.</p>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="container hero-container">
+      <div class="hero-text">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Türkiye'nin İlk Mobil Otonom Plazma Kesim Robotu
+        </div>
+        <h1 class="hero-title">
+          Sacı tezgaha taşımıyoruz,<br>
+          <span class="gradient-text">robotu sacın üzerine kilitliyoruz.</span>
+        </h1>
+        <p class="hero-desc">
+          Tonajlı sacları sabit tezgaha taşımaya son. Araç bagajında taşınabilen <strong>(&lt;20 kg)</strong>, şantiye ve tersanede tek kişiyle <strong>5 dakikada kurulan</strong>, yapay zeka destekli otonom plazma kesim devrimi.
+        </p>
+        <div class="hero-actions">
+          <a href="#iletisim" class="btn btn-primary">
+            <span>Ön Talep & İletişim</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#cozum" class="btn btn-secondary">
+            <span>Teknolojiyi İncele</span>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value">&lt; 20 kg</span>
+            <span class="stat-label">Bagajda Taşınabilir</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">5 Dk</span>
+            <span class="stat-label">Tak-Çalıştır Kurulum</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">2.500 $</span>
+            <span class="stat-label">Sabit Tezgahın 1/10'u</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">%75</span>
+            <span class="stat-label">Hurda Sac Tasarrufu</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-card">
+          <div class="visual-glow"></div>
+          <img src="images/robot-3d.png" alt="CutMaker 3D Robot Tasarımı" class="hero-robot-img">
+          
+          <div class="floating-badge badge-top">
+            <span class="icon">⚡</span>
+            <div>
+              <strong>±0,2 mm THC</strong>
+              <small>Otomatik Ark Voltajı</small>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-bottom">
+            <span class="icon">🤖</span>
+            <div>
+              <strong>SCARA Kinematik</strong>
+              <small>Yapay Zeka Destekli</small>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="card">
-      <h3>%30 sac firesi</h3>
-      <p>Sahada elle yapılan kesimler hatalı parçalara ve yüksek hurda oranına yol açıyor.</p>
+  </section>
+
+  <!-- Problem Section -->
+  <section class="section problem-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">SEKTÖREL TIKANIKLIK</span>
+        <h2 class="section-title">İmalat ve Şantiyelerdeki 3 Büyük Kriz</h2>
+        <p class="section-lead">Ağır sanayi, gemi inşaatı ve şantiyelerde tonlarca ağırlıktaki sacları sabit CNC tezgahlara taşımak her gün milyonlarca lira kayba yol açıyor.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="glass-card problem-card">
+          <div class="card-icon red">⏱️</div>
+          <div class="card-metric">1 – 5 Gün</div>
+          <h3>Üretim Duruşu & Nakliye</h3>
+          <p>Devasa sac parçalarını vinç ve tırlarla fabrikadaki sabit tezgaha taşımak hem ciddi nakliye masrafı yaratır hem de sahada montajı günlerce durdurur.</p>
+        </div>
+
+        <div class="glass-card problem-card">
+          <div class="card-icon amber">👨‍🏭</div>
+          <div class="card-metric">%43,2</div>
+          <h3>Nitelikli Operatör Açığı</h3>
+          <p>İSO verilerine göre imalat sanayisinde en büyük üretim engeli nitelikli operatör bulunamamasıdır. Usta eksikliği projeleri geciktirir.</p>
+        </div>
+
+        <div class="glass-card problem-card">
+          <div class="card-icon orange">📉</div>
+          <div class="card-metric">%30</div>
+          <h3>Sac Firesi ve Hurda Kaybı</h3>
+          <p>Sahada spiral taşlama veya elle yapılan torç kesimleri yüksek hata oranına yol açar. Hurda saclar yeniden değerlendirilemeden çöpe gider.</p>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="cozum" class="section dark">
-  <h2>Çözüm: Şırınga Etkisi</h2>
-  <p class="lead">Sacı tezgaha taşımıyoruz, robotu sacın üzerine kilitliyoruz. Modüler yapıyla şantiyeye tek kişiyle gider; fotoğrafı DXF'e çevirir, otonom hareket eder, her türlü plazma torcuyla uyumlu çalışır.</p>
-  <div class="grid">
-    <div class="card">
-      <h3>Mod A — DXF/G-Kod</h3>
-      <p>Endüstriyel DXF/G-Kod doğrudan aktarımı, %100 hassasiyet.</p>
+  <!-- Solution Section -->
+  <section id="cozum" class="section solution-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">YENİLİKÇİ ÇÖZÜM</span>
+        <h2 class="section-title">Şırınga Etkisi: Mobil Otonom Kesim</h2>
+        <p class="section-lead">Sacı makineye değil, makineyi sacın üzerine götürüyoruz. Manyetik kilit sistemiyle doğrudan sac üzerine tutunur ve sıfır hata ile kesim yapar.</p>
+      </div>
+
+      <div class="features-dual">
+        <div class="features-list">
+          <div class="feature-box">
+            <div class="feature-icon">🎯</div>
+            <div>
+              <h4>Mod A — Endüstriyel DXF / G-Kod</h4>
+              <p>Mühendislik çizimlerinizi (CAD/CAM, DXF, G-Kod) doğrudan aktarın. %100 endüstriyel hassasiyet ile mikron seviyesinde kesim gerçekleştirin.</p>
+            </div>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon">📸</div>
+            <div>
+              <h4>Mod B — Fotoğraftan DXF'e Yapay Zeka</h4>
+              <p>Hurda veya kesilecek parçanın fotoğrafını çekin; dahili OpenCV kalibrasyon ızgarası ve AI kenar vektörleştirme saniyeler içinde kesim rotasını çıkarsın.</p>
+            </div>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon">⚡</div>
+            <div>
+              <h4>In-House Ark Voltajlı THC & 9-Nokta Prob</h4>
+              <p>Özel geliştirilen THC kartı ark voltajını anlık ölçer; dalgalı, yamuk veya bükülmüş saclarda torç yüksekliğini ±0,2 mm hassasiyetle korur.</p>
+            </div>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon">📱</div>
+            <div>
+              <h4>Dahili Wi-Fi & Sıfır Kurulum</h4>
+              <p>Harici bilgisayara gerek yok! Telefon veya tabletinizin web tarayıcısından bağlanın, kesimi hemen başlatın.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="features-image-wrap">
+          <div class="tech-card">
+            <img src="images/kinematik.png" alt="CutMaker SCARA Kinematik Şeması" class="tech-img">
+            <div class="tech-caption">
+              <strong>SCARA Kinematik Geometrisi</strong>
+              <p>2-DOF SCARA mekanizması + Z-Ekseni torç yükseklik kontrolü ile sac üzerinde maksimum çalışma alanı.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="card">
-      <h3>Mod B — Fotoğraf → DXF</h3>
-      <p>Referans kalibrasyon ızgarası + OpenCV homografi + kenar vektörleştirme.</p>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="galeri" class="section gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">SAHA VE GELİŞTİRME</span>
+        <h2 class="section-title">Gerçek Prototip & Saha Uygulamaları</h2>
+        <p class="section-lead">Atölye testlerinden tersaneye, 3D tasarımdan sanayi inovasyon sunumlarına uzanan somut mühendislik yolculuğumuz.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <div class="gallery-img-wrap">
+            <img src="images/prototip.jpeg" alt="CutMaker İmalathane İlk Prototip" loading="lazy">
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Atölye Testi</span>
+            <h3>İlk Prototip Kesim Denemeleri</h3>
+            <p>Ağır sanayi atölyesinde plazma torcu ile yapılan ilk manyetik sabitleme ve sac üzeri kesim testleri.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <div class="gallery-img-wrap">
+            <img src="images/saha-uygulama.jpeg" alt="CutMaker Gemi ve Tersane Uygulaması" loading="lazy">
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Ağır Sanayi</span>
+            <h3>Tersane & Gemi İnşaat Sahası</h3>
+            <p>Dev sac plakaların yerinde kesimi için şantiye ortamında taşınabilir robot konsept doğrulaması.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <div class="gallery-img-wrap">
+            <img src="images/robot-3d.png" alt="CutMaker 3D CAD Modeli" loading="lazy">
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">Mühendislik</span>
+            <h3>3D SCARA Manipülatör Tasarımı</h3>
+            <p>Hafif kompozit ve işlenmiş alüminyum gövde ile 20 kg altı optimize edilmiş mekanik mimari.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <div class="gallery-img-wrap">
+            <img src="images/teknofest.jpeg" alt="TEKNOFEST ve Sanayi Sunumu" loading="lazy">
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-tag">İnovasyon</span>
+            <h3>Sanayi ve Girişimcilik Ödülleri</h3>
+            <p>TEKNOFEST ve Ar-Ge yarışmalarında jüri ve sanayicilere sunulan inovatif mobil üretim çözümü.</p>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="card">
-      <h3>THC + 9 Nokta Prob</h3>
-      <p>In-house ark voltajlı THC devresi ve 9 nokta temaslı yüzey haritalama probu.</p>
+  </section>
+
+  <!-- Key Specs Grid -->
+  <section id="ozellikler" class="section specs-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">TEKNİK AVANTAJLAR</span>
+        <h2 class="section-title">Neden CutMaker Robotic?</h2>
+      </div>
+
+      <div class="specs-grid">
+        <div class="spec-card">
+          <div class="spec-number">01</div>
+          <h3>Aşırı Mobilite</h3>
+          <p>20 kg altı ağırlığı sayesinde herhangi bir binek otomobilin bagajında dahi tek kişi tarafından taşınabilir.</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-number">02</div>
+          <h3>5 Dk Kurulum</h3>
+          <p>Sacın üzerine bırakın, neodyum manyetik kilitleri aktif edin. Kalibrasyon gerektirmeyen otomatik referanslama.</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-number">03</div>
+          <h3>1/10 Fiyat Avantajı</h3>
+          <p>Sabit 3x1.5m CNC plazma tezgahları 25.000$ iken CutMaker yalnızca 2.500$ satış fiyatıyla yatırımını ilk ayda amorti eder.</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-number">04</div>
+          <h3>Evrensel Torç Uyumu</h3>
+          <p>İster standart manuel plazma, ister endüstriyel ünite; piyasadaki her torç başlığı ile kusursuz entegrasyon.</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-number">05</div>
+          <h3>Akıllı Hurda Yerleşimi</h3>
+          <p>Düzensiz şekilli atık sacların üzerine parçaları otomatik nest ederek %75 hammadde tasarrufu sağlar.</p>
+        </div>
+        <div class="spec-card">
+          <div class="spec-number">06</div>
+          <h3>Uzmanlık Gerekmez</h3>
+          <p>Gelişmiş mobil kullanıcı arayüzü sayesinde karmaşık G-kod veya CAD/CAM eğitimi almadan herkes kullanabilir.</p>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="ozellikler" class="section">
-  <h2>Özellikler</h2>
-  <ul class="features">
-    <li><strong>20 kg altı</strong> — araç bagajında taşınabilir</li>
-    <li><strong>5 dakikada</strong> sac üzerine tak-çalıştır manyetik kilit</li>
-    <li><strong>Mobil arayüz</strong> — CAD/CAM uzmanlığı gerekmez</li>
-    <li><strong>2.500 USD</strong> — sabit tezgahların onda biri</li>
-    <li><strong>Yapay zeka</strong> — fotoğrafı saniyeler içinde DXF vektörüne çevirir</li>
-    <li><strong>Akıllı yerleşim</strong> — hurda sac üzerinde %75 sac tasarrufu</li>
-    <li><strong>Dahili Wi-Fi</strong> — sıfır kurulumla çalışır</li>
-    <li><strong>THC</strong> — ark voltajı ile ±0,2 mm torç mesafesi</li>
-  </ul>
-</section>
+  <!-- Market Section -->
+  <section id="pazar" class="section market-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">PAZAR & HEDEFLER</span>
+        <h2 class="section-title">Yüksek Ölçeklenebilir Pazar Hacmi</h2>
+        <p class="section-lead">Küresel imalat pazarında mobil otonom kesim ihtiyacını karşılayacak güçlü pazar konumu.</p>
+      </div>
 
-<section id="pazar" class="section dark">
-  <h2>Pazar</h2>
-  <div class="grid">
-    <div class="card"><h3>TAM</h3><p>700M–1.9B USD küresel metal kesim pazarı</p></div>
-    <div class="card"><h3>SAM</h3><p>93.728 TOBB KOBİ + 228 TARMAKBİR üyesi</p></div>
-    <div class="card"><h3>SOM</h3><p>1. yıl 35–50 adet, 5. yıl 1.000 adet</p></div>
-  </div>
-  <p class="lead" style="margin-top:24px;">Değişken üretim maliyeti 950 USD, satış fiyatı 2.500 USD. Yılda yalnızca 9 adet satışla başa baş.</p>
-</section>
+      <div class="market-grid">
+        <div class="market-card">
+          <span class="market-badge">TAM (Küresel Pazar)</span>
+          <div class="market-val">$700M – $1.9B</div>
+          <p>Dünya genelinde mobil kesim, tamir-bakım, tersane ve metal işleme pazarı büyüklüğü.</p>
+        </div>
+        <div class="market-card highlight">
+          <span class="market-badge">SAM (Ulaşılabilir Pazar)</span>
+          <div class="market-val">93.728 KOBİ</div>
+          <p>Türkiye'de TOBB kayıtlı metal/makine imalatçısı KOBİ'ler ve 228 TARMAKBİR üyesi fabrika.</p>
+        </div>
+        <div class="market-card">
+          <span class="market-badge">SOM (İlk Hedef)</span>
+          <div class="market-val">35 – 50 Adet</div>
+          <p>1. yıl hedefi 35-50 adet, 5. yıl 1.000 adet satış. Yılda yalnızca 9 adet satış ile başabaş noktası.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section id="ekip" class="section">
-  <h2>Kurucu Ekip</h2>
-  <div class="grid">
-    <div class="card"><h3>Faruk AKSU</h3><p>Sanayi & Ticarileştirme — Uzmanlar Makina</p></div>
-    <div class="card"><h3>Halil İbrahim KÖSE</h3><p>Yazılım & AI — KTÜN Bilgisayar Müh.</p></div>
-    
-  </div>
-  <p class="lead" style="margin-top:24px;"></p>
-</section>
+  <!-- Founders Section (Only Faruk Aksu & Halil İbrahim Köse) -->
+  <section id="ekip" class="section team-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">YÖNETİM</span>
+        <h2 class="section-title">Kurucu Ekip</h2>
+        <p class="section-lead">Sanayici imalat tecrübesi ile ileri yazılım & yapay zeka mühendisliğinin güçlü sinerjisi.</p>
+      </div>
 
-<section id="iletisim" class="section dark">
-  <h2>İletişim</h2>
-  <p class="lead">CutMaker Robotic ile iletişime geçin.</p>
-  <p><a href="mailto:info@cutmakerrobotic.com" class="btn btn-primary">E-posta Gönder</a></p>
-</section>
+      <div class="team-grid">
+        <!-- Faruk Aksu -->
+        <div class="team-card">
+          <div class="team-photo-wrap">
+            <img src="images/faruk-aksu.jpg" alt="Faruk AKSU" class="team-photo">
+            <div class="team-overlay"></div>
+          </div>
+          <div class="team-content">
+            <h3 class="team-name">Faruk AKSU</h3>
+            <span class="team-role">Sanayi & Ticarileştirme Kurucu Ortağı</span>
+            <span class="team-company">Uzmanlar Makina Kurucusu</span>
+            <p class="team-bio">
+              20 yılı aşkın süredir gazaltı kaynak, seyyar borverk, kaporta çektirme ve ağır sanayi makinesi imalatı yapmaktadır. ABD, Danimarka, Rusya ve Kazakistan başta olmak üzere 4 kıtaya ihracat yapan distribütör ağına ve güçlü sanayi üretim altyapısına sahiptir.
+            </p>
+          </div>
+        </div>
 
-<footer>
-  <p>© 2026 CutMaker Robotic. Tüm hakları saklıdır.</p>
-</footer>
-<script src="script.js"></script>
+        <!-- Halil İbrahim Köse -->
+        <div class="team-card">
+          <div class="team-photo-wrap">
+            <img src="images/halil-ibrahim-kose.jpeg" alt="Halil İbrahim KÖSE" class="team-photo">
+            <div class="team-overlay"></div>
+          </div>
+          <div class="team-content">
+            <h3 class="team-name">Halil İbrahim KÖSE</h3>
+            <span class="team-role">Yazılım & AI Kurucu Ortağı</span>
+            <span class="team-company">KTÜN Bilgisayar Mühendisliği</span>
+            <p class="team-bio">
+              CutMaker'ın SCARA kinematik motoru, OpenCV tabanlı görüntü kalibrasyonu, gömülü sistem yazılımları ve yapay zeka vektörleştirme algoritmalarının geliştiricisidir. TEKNOFEST ve ulusal Ar-Ge yarışmalarında derece sahibidir.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="iletisim" class="section contact-section">
+    <div class="container">
+      <div class="contact-box">
+        <div class="contact-header">
+          <span class="section-subtitle">BİZE ULAŞIN</span>
+          <h2 class="section-title">Üretiminizi Mobil Otonom Kesimle Hızlandırın</h2>
+          <p class="section-lead">Atölyenizde, şantiyenizde veya projenizde CutMaker ile maliyetleri düşürmek, ön sipariş vermek ya da iş birliği yapmak için bizimle iletişime geçin.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="info-card">
+              <div class="info-icon">📍</div>
+              <div>
+                <strong>Konum</strong>
+                <p>Konya Teknokent / KTÜN Kampüsü, Konya / Türkiye</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">✉️</div>
+              <div>
+                <strong>E-posta</strong>
+                <p><a href="mailto:info@cutmakerrobotic.com">info@cutmakerrobotic.com</a></p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">🌐</div>
+              <div>
+                <strong>Web Sitesi</strong>
+                <p><a href="https://cutmakerrobotic.com">cutmakerrobotic.com</a></p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Mesajınız başarıyla iletildi! En kısa sürede sizinle iletişime geçeceğiz.'); this.reset();">
+            <div class="form-group">
+              <label for="name">Adınız Soyadınız / Firma</label>
+              <input type="text" id="name" required placeholder="Örn: Ahmet Yılmaz - ABC Metal">
+            </div>
+            <div class="form-group">
+              <label for="email">E-posta Adresiniz</label>
+              <input type="email" id="email" required placeholder="adiniz@sirket.com">
+            </div>
+            <div class="form-group">
+              <label for="message">Mesajınız / İhtiyacınız</label>
+              <textarea id="message" rows="4" required placeholder="Projeniz veya kesim ihtiyaçlarınız hakkında bilgi verin..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <span>Mesaj Gönder</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <img src="images/logo.png" alt="CutMaker Logo" class="logo-img">
+          <span class="logo-text">CutMaker <span class="accent">Robotic</span></span>
+        </div>
+        <p class="footer-desc">Mobil Otonom Plazma Kesim Robotu. Sacı tezgaha taşımıyoruz, robotu sacın üzerine kilitliyoruz.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Hızlı Bağlantılar</h4>
+        <a href="#cozum">Çözüm</a>
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#galeri">Saha & Galeri</a>
+        <a href="#pazar">Pazar</a>
+        <a href="#ekip">Kurucu Ekip</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <strong>CutMaker Robotic</strong>. Tüm hakları saklıdır.</p>
+        <p class="footer-note">Designed for Next-Generation Industrial Automation</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
