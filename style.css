@@ -851,13 +851,13 @@ img {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 50px;
+  max-width: 760px;
+  margin: 0 auto;
 }
 
 .contact-info {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -1044,7 +1044,7 @@ img {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
   }
-  .cards-grid, .specs-grid, .market-grid, .gallery-grid, .team-grid, .contact-grid {
+  .cards-grid, .specs-grid, .market-grid, .gallery-grid, .team-grid, .contact-grid, .contact-info {
     grid-template-columns: 1fr;
   }
   .contact-box {

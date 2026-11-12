@@ -1,19 +1,6 @@
 // CutMaker Robotic - Web Scripts
 
 document.addEventListener('DOMContentLoaded', () => {
-  const contactForm = document.getElementById('contactForm');
-  if (contactForm) {
-    contactForm.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const name = document.getElementById('name').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const message = document.getElementById('message').value.trim();
-      const subject = `CutMaker iletişim talebi — ${name}`;
-      const body = `Ad / Firma: ${name}\nE-posta: ${email}\n\n${message}`;
-      window.location.href = `mailto:hik06ibrahim@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    });
-  }
-
   // Mobile Navigation Toggle
   const navToggle = document.getElementById('navToggle');
   const navMenu = document.getElementById('navMenu');
