@@ -18,18 +18,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Navbar background shadow on scroll
-  const navbar = document.getElementById('navbar');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-      navbar.style.borderBottomColor = 'rgba(255, 107, 0, 0.3)';
-      navbar.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.6)';
-    } else {
-      navbar.style.borderBottomColor = 'rgba(255, 255, 255, 0.08)';
-      navbar.style.boxShadow = 'none';
-    }
-  });
-
   // Smooth Scroll for anchor links
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
