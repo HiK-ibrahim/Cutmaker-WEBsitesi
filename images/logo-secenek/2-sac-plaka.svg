@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- 2 · Sac plaka: üstten sac levha, içine kesilen daire + iç içe yerleşen parça -->
+  <rect x="10" y="12" width="44" height="40" rx="8" fill="#FFC400"/>
+  <circle cx="28" cy="28" r="11" stroke="#141311" stroke-width="3" stroke-dasharray="3.5 3.5"/>
+  <rect x="38" y="38" width="10" height="9" rx="2" fill="#141311"/>
+</svg>

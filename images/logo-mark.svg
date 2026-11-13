@@ -1,15 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="CutMaker Robotic işareti">
-  <g stroke="#FFC400" stroke-width="8" stroke-linecap="round">
-    <path d="M16 30H44"/>
-    <path d="M44 30L54 38"/>
-    <path d="M54 38V52" stroke-width="6"/>
-  </g>
-  <rect x="8" y="46" width="18" height="10" rx="2" fill="#FFC400"/>
-  <rect x="12" y="26" width="8" height="20" rx="2" fill="#FFC400"/>
-  <g fill="#141311">
-    <circle cx="16" cy="30" r="2.2"/>
-    <circle cx="44" cy="30" r="2.2"/>
-    <circle cx="54" cy="38" r="2.2"/>
-  </g>
-  <path d="M46 58H62" stroke="#FFC400" stroke-width="2.5" stroke-dasharray="4 4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="CutMaker Robotic">
+  <!-- Plakada C: kesim tamamlanmamış, robot noktası sıradaki hamlede -->
+  <rect x="8" y="8" width="48" height="48" rx="10" fill="#FFC400"/>
+  <path d="M40 20.5 A14 14 0 1 0 25 44.1" stroke="#141311" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="36.8" cy="45.2" r="4.5" fill="#141311"/>
 </svg>

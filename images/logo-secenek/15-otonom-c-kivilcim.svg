@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- 15 · Otonom C + kıvılcım: robot C'yi keserken kıvılcım saçıyor -->
+  <path d="M42 17 A18 18 0 1 0 42 47" stroke="#FFC400" stroke-width="6.5" stroke-dasharray="6 4"/>
+  <circle cx="42" cy="47" r="5.5" fill="#FFC400"/>
+  <g stroke="#FFC400" stroke-width="3" stroke-linecap="round">
+    <path d="M49 43 L53 41"/>
+    <path d="M50 51 L54 54"/>
+  </g>
+</svg>

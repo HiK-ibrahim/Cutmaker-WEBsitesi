@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- 6 · H kerf: HİK baş harfi, H'nin ortasındaki bar kesim yolu -->
+  <g stroke="#FFC400" stroke-width="9" stroke-linecap="round">
+    <path d="M16 14 V50"/>
+    <path d="M48 14 V50"/>
+  </g>
+  <path d="M18 32 H46" stroke="#FFC400" stroke-width="7" stroke-linecap="round" stroke-dasharray="5 5"/>
+</svg>

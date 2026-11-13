@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- 12 · Levha + kerf girişi: yatay sac, kesim kenardan C'ye bağlanıyor -->
+  <rect x="6" y="14" width="52" height="36" rx="8" fill="#FFC400"/>
+  <path d="M39.4 21.3 A13 13 0 1 0 39.4 42.7" stroke="#141311" stroke-width="8" stroke-linecap="round"/>
+  <path d="M52 32 H43" stroke="#141311" stroke-width="4" stroke-linecap="round" stroke-dasharray="3.5 3.5"/>
+</svg>

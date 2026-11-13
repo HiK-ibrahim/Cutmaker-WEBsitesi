@@ -1,9 +1,11 @@
 # CutMaker Robotic — Unslop Raporu
 
 > **GÜNCELLEME:** Bu rapor uygulanmıştır (2026-11-13). `index.html`, `style.css`, `script.js`
-> tüm geçişlere göre yeniden yazıldı; yeni logo `images/logo-mark.svg`, favicon
-> `images/favicon.svg` + `images/favicon.png` olarak eklendi. Eski `logo.png` artık
-> kullanılmıyor (dosya duruyor; isterseniz silin).
+> tüm geçişlere göre yeniden yazıldı. Final logo (kullanıcı seçimi): **"plakada C"** —
+> sarı sac plakası, içinden kesilen C ve kesimi devam ettiren robot noktası
+> (`images/logo-mark.svg`, `images/favicon.svg`, `images/favicon.png`).
+> Eski `logo.png` artık kullanılmıyor (dosya duruyor; isterseniz silin).
+> Diğer logo alternatifleri `images/logo-secenek/` klasöründe duruyor.
 
 Tarama: index.html + style.css + tarayıcıda tam sayfa görüntü.
 Kodda değişiklik **yapılmadı**; bu dosya uygulama talimatıdır.

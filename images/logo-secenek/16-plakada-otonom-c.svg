@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- 16 · Plakada otonom C (7+10 füzyonu): kesim levhada devam ediyor -->
+  <rect x="8" y="8" width="48" height="48" rx="10" fill="#FFC400"/>
+  <path d="M40 20.5 A14 14 0 1 0 40 43.5" stroke="#141311" stroke-width="8" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <circle cx="40" cy="43.5" r="4.5" fill="#141311"/>
+</svg>

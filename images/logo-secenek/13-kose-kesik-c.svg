@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- 13 · Köşe kesik levha: köşesi kesilen sac + içinden çıkan C -->
+  <path d="M18 8 H36 L56 28 V46 Q56 56 46 56 H18 Q8 56 8 46 V18 Q8 8 18 8 Z" fill="#FFC400"/>
+  <path d="M36 8 L56 28" stroke="#141311" stroke-width="3" stroke-dasharray="3.5 3.5"/>
+  <path d="M36.9 24.2 A12 12 0 1 0 36.9 43.8" stroke="#141311" stroke-width="8" stroke-linecap="round"/>
+</svg>
