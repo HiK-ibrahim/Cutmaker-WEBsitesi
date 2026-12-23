@@ -778,6 +778,160 @@ img {
 }
 
 /* ==========================================================================
+   Malzeme Kapasitesi & Kullanım Alanları
+   ========================================================================== */
+.apps-section {
+  background: var(--bg);
+}
+
+.material-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.material-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+  font-size: 14px;
+}
+
+.material-table thead th {
+  text-align: left;
+  padding: 16px 20px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.material-table tbody td {
+  padding: 15px 20px;
+  color: var(--text-2);
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.material-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.material-table tbody tr:hover td {
+  background: rgba(255, 196, 0, 0.03);
+}
+
+.material-table td strong {
+  display: block;
+  color: var(--text-1);
+  font-weight: 600;
+}
+
+.mat-sub {
+  display: block;
+  font-size: 12px;
+  color: var(--text-3);
+  margin-top: 2px;
+}
+
+.mm-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 196, 0, 0.14);
+  border: 1px solid rgba(255, 196, 0, 0.32);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.material-note {
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--text-3);
+  line-height: 1.6;
+}
+
+.sector-header {
+  margin: 56px 0 24px;
+}
+
+.sector-header h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-1);
+}
+
+.sectors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.sector-card h4 {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-1);
+  margin: 6px 0 14px;
+}
+
+.sector-card.highlight-sector {
+  border-color: rgba(255, 196, 0, 0.35);
+  background: linear-gradient(180deg, rgba(255, 196, 0, 0.06) 0%, var(--surface) 100%);
+}
+
+.sector-card.sector-wide {
+  grid-column: 1 / -1;
+}
+
+.sector-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sector-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 13.5px;
+  color: var(--text-2);
+  line-height: 1.55;
+}
+
+.sector-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.sector-list li strong {
+  color: var(--text-1);
+  font-weight: 500;
+}
+
+.sector-list-cols {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 28px;
+}
+
+/* ==========================================================================
    Footer
    ========================================================================== */
 .footer {
@@ -882,7 +1036,7 @@ img {
   .features-dual {
     grid-template-columns: 1fr;
   }
-  .cards-grid, .specs-grid, .market-grid {
+  .cards-grid, .specs-grid, .market-grid, .sectors-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -928,7 +1082,7 @@ img {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
   }
-  .cards-grid, .specs-grid, .market-grid, .gallery-grid, .team-grid, .contact-info {
+  .cards-grid, .specs-grid, .market-grid, .gallery-grid, .team-grid, .contact-info, .sectors-grid, .sector-list-cols {
     grid-template-columns: 1fr;
   }
   .contact-box {
