@@ -214,77 +214,111 @@
         <p class="section-lead">Evrensel başlık tutucusu sayesinde plazma, oksijen, lazer, bıçak veya markalama başlığı takılarak siyah sactan paslanmaza, bakırdan EVA köpüğe kadar geniş bir malzeme yelpazesinde kesim yapar</p>
       </div>
 
-      <!-- Kesim Kapasitesi Tablosu -->
-      <div class="material-table-wrap">
-        <table class="material-table">
-          <thead>
-            <tr>
-              <th>Malzeme Türü</th>
-              <th>Başlık / Yöntem</th>
-              <th>Hassas Kesim</th>
-              <th>Maks. Kapasite</th>
-              <th>Tipik Parçalar</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Siyah Sac / Karbon Çelik</strong><span class="mat-sub">ST37 · S235 · S355</span></td>
-              <td>Plazma Torcu (40–120A)</td>
-              <td><span class="mm-badge">1 – 20 mm</span></td>
-              <td>35 mm</td>
-              <td>Taban plakası, bayrak sacı, flanş, ray altlığı</td>
-            </tr>
-            <tr>
-              <td><strong>Paslanmaz Çelik</strong><span class="mat-sub">304 · 316 · 430</span></td>
-              <td>Plazma Torcu</td>
-              <td><span class="mm-badge">1 – 15 mm</span></td>
-              <td>25 mm</td>
-              <td>Gıda/kimya tesisatı flanşları, tank kapakları, braketler</td>
-            </tr>
-            <tr>
-              <td><strong>Alüminyum Levha</strong><span class="mat-sub">5000 · 6000 Serisi</span></td>
-              <td>Plazma / Lazer</td>
-              <td><span class="mm-badge">1 – 12 mm</span></td>
-              <td>20 mm</td>
-              <td>Hafif şasi braketleri, makine kapakları, tekne yamaları</td>
-            </tr>
-            <tr>
-              <td><strong>Bakır &amp; Pirinç Sac</strong><span class="mat-sub">Elektrolitik Bakır · Pirinç</span></td>
-              <td>Plazma Torcu (Yüksek Akım)</td>
-              <td><span class="mm-badge">1 – 8 mm</span></td>
-              <td>12 mm</td>
-              <td>Elektrik baraları, iletken bağlantı plakaları, dişliler</td>
-            </tr>
-            <tr>
-              <td><strong>Kalın Yapı Çeliği</strong><span class="mat-sub">Ağır Sanayi Levhaları</span></td>
-              <td>Oksijen (Oxy-Fuel) Başlığı</td>
-              <td><span class="mm-badge">15 – 50 mm</span></td>
-              <td>80 mm</td>
-              <td>Köprü/tersane plakaları, kepçe kulakları, ağır flanşlar</td>
-            </tr>
-            <tr>
-              <td><strong>Pleksi, MDF &amp; Kontrplak</strong><span class="mat-sub">Akrilik · Dekota · Ahşap</span></td>
-              <td>Lazer Başlığı (Opsiyonel)</td>
-              <td><span class="mm-badge">1 – 10 mm</span></td>
-              <td>15 mm</td>
-              <td>Kutu harf, tabela, firma logosu, mimari maket</td>
-            </tr>
-            <tr>
-              <td><strong>Conta Levhaları</strong><span class="mat-sub">Klingerit · Kauçuk · Mantar</span></td>
-              <td>Bıçak (Drag Knife) / Lazer</td>
-              <td><span class="mm-badge">0,5 – 6 mm</span></td>
-              <td>8 mm</td>
-              <td>Motor, pompa, vana ve cıvata delikli flanş contaları</td>
-            </tr>
-            <tr>
-              <td><strong>EVA Sünger &amp; Köpük</strong><span class="mat-sub">EPS · XPS · Shadow Foam</span></td>
-              <td>Bıçak / Sıcak Tel Başlığı</td>
-              <td><span class="mm-badge">5 – 50 mm</span></td>
-              <td>80 mm</td>
-              <td>Takım çantası alet yuvası, ambalaj kalıbı, köpük tabela</td>
-            </tr>
-          </tbody>
-        </table>
+      <!-- Kesim Kapasitesi Kartları (Her Malzeme İçin Görsel + Kalınlık) -->
+      <div class="materials-grid">
+        <article class="material-card">
+          <div class="material-img-wrap">
+            <img src="images/malzemeler/siyah-sac.jpg" alt="Plazma ile kesilmiş delikli siyah sac taban plakası" loading="lazy">
+            <span class="material-mm-pill">1 – 20 mm</span>
+          </div>
+          <div class="material-body">
+            <span class="material-head-tag">Plazma Torcu (40–120A)</span>
+            <h4>Siyah Sac / Karbon Çelik</h4>
+            <p class="material-grade">ST37 · S235 · S355 · Maks. 35 mm</p>
+            <p class="material-parts">Taban plakası, bayrak sacı, flanş, ankraj levhası ve ray altlığı</p>
+          </div>
+        </article>
+
+        <article class="material-card">
+          <div class="material-img-wrap">
+            <img src="images/malzemeler/paslanmaz-celik.jpg" alt="Paslanmaz çelik 304 boru flanşı" loading="lazy">
+            <span class="material-mm-pill">1 – 15 mm</span>
+          </div>
+          <div class="material-body">
+            <span class="material-head-tag">Plazma Torcu</span>
+            <h4>Paslanmaz Çelik</h4>
+            <p class="material-grade">304 · 316 · 430 · Maks. 25 mm</p>
+            <p class="material-parts">Gıda/kimya tesisatı flanşları, tank kapakları ve korozyona dayanıklı braketler</p>
+          </div>
+        </article>
+
+        <article class="material-card">
+          <div class="material-img-wrap">
+            <img src="images/malzemeler/aluminyum.jpg" alt="Alüminyum levha montaj braketi" loading="lazy">
+            <span class="material-mm-pill">1 – 12 mm</span>
+          </div>
+          <div class="material-body">
+            <span class="material-head-tag">Plazma / Lazer</span>
+            <h4>Alüminyum Levha</h4>
+            <p class="material-grade">5000 · 6000 Serisi · Maks. 20 mm</p>
+            <p class="material-parts">Hafif şasi braketleri, makine koruma kapakları, tekne ve gövde yamaları</p>
+          </div>
+        </article>
+
+        <article class="material-card">
+          <div class="material-img-wrap">
+            <img src="images/malzemeler/bakir-pirinc.jpg" alt="Bakır bara plakası ve pirinç dişli" loading="lazy">
+            <span class="material-mm-pill">1 – 8 mm</span>
+          </div>
+          <div class="material-body">
+            <span class="material-head-tag">Plazma (Yüksek Akım)</span>
+            <h4>Bakır &amp; Pirinç Sac</h4>
+            <p class="material-grade">Elektrolitik Bakır · Pirinç · Maks. 12 mm</p>
+            <p class="material-parts">Elektrik baraları, iletken bağlantı plakaları, pirinç dişliler ve şimler</p>
+          </div>
+        </article>
+
+        <article class="material-card">
+          <div class="material-img-wrap">
+            <img src="images/malzemeler/kalin-celik.jpg" alt="Oksijen ile kesilmiş kalın yapı çeliği bayrak sacı ve kepçe kulağı" loading="lazy">
+            <span class="material-mm-pill">15 – 50 mm</span>
+          </div>
+          <div class="material-body">
+            <span class="material-head-tag">Oksijen (Oxy-Fuel) Başlığı</span>
+            <h4>Kalın Yapı Çeliği</h4>
+            <p class="material-grade">Ağır Sanayi Levhaları · Maks. 80 mm</p>
+            <p class="material-parts">Köprü/tersane plakaları, kepçe bağlantı kulakları ve ağır sanayi flanşları</p>
+          </div>
+        </article>
+
+        <article class="material-card">
+          <div class="material-img-wrap">
+            <img src="images/malzemeler/pleksi-mdf.jpg" alt="Lazer kesim sarı pleksi harf ve MDF logo" loading="lazy">
+            <span class="material-mm-pill">1 – 10 mm</span>
+          </div>
+          <div class="material-body">
+            <span class="material-head-tag">Lazer Başlığı (Opsiyonel)</span>
+            <h4>Pleksi, MDF &amp; Kontrplak</h4>
+            <p class="material-grade">Akrilik · Dekota · Ahşap · Maks. 15 mm</p>
+            <p class="material-parts">Kutu harf, tabela, firma logosu, boya şablonu ve mimari maket parçaları</p>
+          </div>
+        </article>
+
+        <article class="material-card">
+          <div class="material-img-wrap">
+            <img src="images/malzemeler/conta-levha.jpg" alt="Kauçuk ve klingerit endüstriyel motor ve flanş contaları" loading="lazy">
+            <span class="material-mm-pill">0,5 – 6 mm</span>
+          </div>
+          <div class="material-body">
+            <span class="material-head-tag">Bıçak (Drag Knife) / Lazer</span>
+            <h4>Conta Levhaları</h4>
+            <p class="material-grade">Klingerit · Kauçuk · Mantar · Maks. 8 mm</p>
+            <p class="material-parts">Fotoğraftan kopyalanan motor, pompa, vana ve cıvata delikli flanş contaları</p>
+          </div>
+        </article>
+
+        <article class="material-card">
+          <div class="material-img-wrap">
+            <img src="images/malzemeler/eva-kopuk.jpg" alt="Siyah sarı EVA shadow foam takım çantası alet yuvası" loading="lazy">
+            <span class="material-mm-pill">5 – 50 mm</span>
+          </div>
+          <div class="material-body">
+            <span class="material-head-tag">Bıçak / Sıcak Tel Başlığı</span>
+            <h4>EVA Sünger &amp; Köpük</h4>
+            <p class="material-grade">EPS · XPS · Shadow Foam · Maks. 80 mm</p>
+            <p class="material-parts">Takım çantası içi birebir alet yuvası, koruyucu ambalaj kalıbı ve köpük tabela</p>
+          </div>
+        </article>
       </div>
       <p class="material-note">
         * Metal kesim kalınlığı kullanılan plazma güç kaynağının amper değerine (40A–120A) ve torç tipine göre ölçeklenir. Kalem/markalama başlığı ile kesim öncesi büyük sac levhalar üzerine şablon ve delik ekseni markalaması da yapılabilir.
